@@ -1,13 +1,13 @@
 "use client";
 import { Target, Heart, Award, Zap, Facebook, Instagram, Twitter, Youtube, Dumbbell, Users, Clock, Star, Crown, Mail, Phone, MapPin } from 'lucide-react';
 export const navItems = [
-  { name: "Home", href: "home" },
-  { name: "About", href: "about" },
-  { name: "Shop", href: "shop" },
+  { name: "Home", href: "/" },
+  { name: "About", href: "/about" },
+  { name: "Shop", href: "/shop" },
   //   { name: "Video", href: "#video" },
     { name: "Faq", href: "/faq" },
     { name: "Blog", href: "/blog" },
-  { name: "Contact", href: "contact" },
+  { name: "Contact", href: "/contact" },
 ];
 
 export const FullblogPosts = [
@@ -15,7 +15,7 @@ export const FullblogPosts = [
     id: 1,
     title: "Why I Wrote a Book at 83 (And Why You Should Read It)",
     slug: "why-i-wrote-a-book",
-    href: "post-page1",
+    href: "/",
     content: `
       <p>At 83, people expect you to slow down, stay quiet, or stick to bingo. But I believe aging isn't the end of expression, it's the peak of perspective. After decades of living, teaching, painting, raising eyebrows, and asking too many questions, I found myself on my back porch in rural Florida, surrounded by trees, birds, and the kind of stillness that makes you wonder: what if I tried to write it all down?</p>
       
@@ -40,7 +40,7 @@ export const FullblogPosts = [
     id: 2,
     title: "The Kind of Books I Write",
     slug: "the-kind-of-books-i-write",
-    href: "post-page2",
+    href: "/",
     content: `
       <p>You won't find my books under “bestsellers” at the airport. They don’t have a three-step plan to improve your life. They aren’t thrillers. And I’m not trying to “build a brand.”</p>
       

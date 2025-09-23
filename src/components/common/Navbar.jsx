@@ -53,12 +53,14 @@ const Navbar = () => {
     <nav className="font-sans text-lg border-gray-100 bg-primary text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-2">
         <div className="flex items-center justify-between h-16">
-          <div className="flex items-center space-x-2">
-            <Church className="h-8 w-8 text-white" />
-            <span className="text-2xl font-semibold text-white font-sans">
-              Church
-            </span>
-          </div>
+          <Link href="/">
+            <div className="flex items-center space-x-2">
+              <Church className="h-8 w-8 text-white" />
+              <span className="text-2xl font-semibold text-white font-sans">
+                Church
+              </span>
+            </div>
+          </Link>
 
           <div className="hidden md:flex items-center">
             <div className="mr-6 text-lg flex items-baseline space-x-8 list-none">
@@ -77,16 +79,28 @@ const Navbar = () => {
               ))}
             </div>
             <div className="flex gap-x-3">
-
-            <Button variant="ghost" size="lg" className="px-4 py-2" onClick={()=>{setIsDonationModalOpen(true)}}>
-              <HeartHandshake size={130} className="mr-2" />
-              Donate
-            </Button>
-            <Button variant="ghost" size="lg" className="px-4 py-2" onClick={()=>{setIsPrayerModalOpen(true)}}>
-              <HeartHandshake size={130} className="mr-2" />
-              Prayer
-            </Button>
-
+              <Button
+                variant="ghost"
+                size="lg"
+                className="px-4 py-2"
+                onClick={() => {
+                  setIsDonationModalOpen(true);
+                }}
+              >
+                <HeartHandshake size={130} className="mr-2" />
+                Donate
+              </Button>
+              <Button
+                variant="ghost"
+                size="lg"
+                className="px-4 py-2"
+                onClick={() => {
+                  setIsPrayerModalOpen(true);
+                }}
+              >
+                <HeartHandshake size={130} className="mr-2" />
+                Prayer
+              </Button>
             </div>
           </div>
           <button
