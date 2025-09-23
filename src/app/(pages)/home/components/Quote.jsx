@@ -3,7 +3,7 @@ import React from "react";
 
 function Quote() {
   return (
-    <div className="bg-background text-4xl text-white text-center">
+    <div className="bg-background1 text-4xl text-white text-center">
       <div className="mx-auto max-w-7xl py-16">
         <p>
           If you shall confess with your mouth the Lord Jesus, and shall believe

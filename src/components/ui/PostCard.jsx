@@ -52,6 +52,7 @@ function PostCard({posts}) {
                 <Button
                   variant="outline"
                 size="sm"
+                className="bg-primary"
                 >
                   Read More
                   <ArrowRight className="w-4 h-4 ml-1 group-hover/btn:translate-x-1 transition-transform" />

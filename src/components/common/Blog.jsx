@@ -32,7 +32,7 @@ export function Blog({
 
         {showViewAll && (
           <div className="text-center flex justify-center">
-            <Button variant="secondary" size="lg" >
+            <Button variant="secondary" size="lg">
               <Link href="/blog">View All Blog Posts</Link>
             </Button>
           </div>
